@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Functions & Trigonometry</title>
+  </head>
+  <body>
+    <script>
+      // Function to find the sum of arguments
+      function sum(a, b) {
+        return a + b;
+      }
+
+      // Display sum
+      document.write("<h3>Sum of Arguments</h3>");
+      document.write("10 + 20 = " + sum(10, 20) + "<br><br>");
+
+      // Trigonometric values
+      let degree = 30;
+      let radian = degree * (Math.PI / 180);
+
+      document.write("<h3>Trigonometric Values</h3>");
+      document.write("Sin(30°) = " + Math.sin(radian) + "<br>");
+      document.write("Cos(30°) = " + Math.cos(radian) + "<br>");
+      document.write("Tan(30°) = " + Math.tan(radian) + "<br>");
+    </script>
+  </body>
+</html>
