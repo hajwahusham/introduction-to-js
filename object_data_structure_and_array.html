@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Join and Pop</title>
+  </head>
+  <body>
+    <h1>Array Methods</h1>
+
+    <script>
+      let colours = ["teal", "blue", "pink", "baby blue", "crimson", "indigo"];
+
+      // ===== PRINT BY INDEX =====
+      document.write("<h2>Colours by Index</h2>");
+
+      document.write("Index 0: " + colours[0] + "<br>");
+      document.write("Index 1: " + colours[1] + "<br>");
+      document.write("Index 2: " + colours[2] + "<br>");
+      document.write("Index 3: " + colours[3] + "<br>");
+      document.write("Index 4: " + colours[4] + "<br>");
+      document.write("Index 5: " + colours[5] + "<br>");
+
+      // ===== join() =====
+      document.write("<h2>Using join()</h2>");
+
+      let joinedColours = colours.join(" - ");
+
+      document.write(joinedColours + "<br><br>");
+
+      // ===== pop() =====
+      document.write("<h2>Using pop()</h2>");
+
+      colours.pop();
+
+      document.write(colours);
+    </script>
+  </body>
+</html>
