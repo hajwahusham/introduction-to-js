@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>this is the title</title>
+  </head>
+  <body>
+    <h3>
+      click the button below to diplay the page title in two different
+      paragrapghs
+    </h3>
+    <button id="btn">button!</button>
+
+    <p id="para1"></p>
+    <p id="para2"></p>
+
+    <script>
+      document.getElementById("btn").addEventListener("click", function () {
+        var title = document.title;
+
+        document.getElementById("para1").innerText = title;
+        document.getElementById("para2").innerText = title;
+      });
+    </script>
+  </body>
+</html>
